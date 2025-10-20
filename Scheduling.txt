@@ -1,0 +1,38 @@
+Welcome to the Course Scheduling System
+
+Enter the number of classes you want to assign: 2
+
+--- Enter details for class 1 ---
+Course name: Math101
+Credit hour: 3
+Classroom: A201
+Course type (Lecture/Lab/etc): Lecture
+Instructor name: Dr. Rahman
+Department/Non-department: Dept
+Number of students: 40
+Time slot (e.g., 10:00AM): 10:00AM
+Level (Undergraduate/Graduate): Undergraduate
+Weekday (e.g., Sunday): Sunday
+
+--- Enter details for class 2 ---
+Course name: Physics102
+Credit hour: 3
+Classroom: B101
+Course type (Lecture/Lab/etc): Lab
+Instructor name: Dr. Karim
+Department/Non-department: Dept
+Number of students: 30
+Time slot (e.g., 10:00AM): 10:00AM
+Level (Undergraduate/Graduate): Undergraduate
+Weekday (e.g., Sunday): Sunday
+
+All entered courses:
+
+Math101 | A201 | 10:00AM | Sunday | Dr. Rahman
+Physics102 | B101 | 10:00AM | Sunday | Dr. Karim
+
+Checking for schedule collisions...
+
+⚠️ Schedule collision between Math101 and Physics102
+
+✅ Schedule check complete!
